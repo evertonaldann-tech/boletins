@@ -57,7 +57,8 @@ main .wrap{padding-block:48px 72px}
 @media (max-width:760px){
  .ed{grid-template-columns:1fr;gap:14px;padding:20px}
  .ed.atual{border-radius:0 50px 0 0}
- .acts{grid-template-columns:1fr 1fr 1fr;min-width:0}
+ .acts{grid-template-columns:1fr 1fr;min-width:0}
+ .acts .btn.pri{grid-column:1/-1}
  .obra{grid-template-columns:1fr;border-radius:0 60px 0 0}
  .obra img{aspect-ratio:16/10}
  .obra div{padding:22px}
@@ -76,7 +77,7 @@ def lines():
     return f'<svg viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="{d}"/></svg>'
 
 def page(title, pre, body, desc, img=None):
-    og = f'<meta property="og:image" content="{pre}{img}">' if img else ''
+    og = f'<meta property="og:image" content="{D.get("url_base","")}{img}">' if img else ''
     return f"""<!doctype html>
 <html lang="pt-BR">
 <head>
