@@ -21,6 +21,19 @@
           ],
           "pdf": "Boletim_Haus_Petropolis_Ed01.pdf",
           "video": "Maquete_Haus_Petropolis_Ed01.mp4"
+        },
+        {
+          "numero": 2,
+          "pasta": "edicao-02",
+          "data": "23 de dezembro de 2026",
+          "mes": "Dezembro 2026",
+          "resumo": "85 estacas escavadas concretadas (28% do total), armaduras e viga de coroamento em produção, escavação até a cota do subsolo e canteiro de obras concluído.",
+          "destaques": [
+            "85 estacas · 28%",
+            "Canteiro concluído",
+            "Maquete 3D das estacas"
+          ],
+          "pdf": "Boletim_Haus_Petropolis_Ed02.pdf"
         }
       ]
     }
