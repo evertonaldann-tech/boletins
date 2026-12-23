@@ -1,0 +1,23 @@
+{
+  "obras": [
+    {
+      "slug": "haus-petropolis",
+      "nome": "haus Petrópolis",
+      "descricao": "Torre residencial em Petrópolis, Natal/RN.",
+      "imagem": "assets/haus-torre.jpg",
+      "logo": "assets/haus-logo-branco.png",
+      "edicoes": [
+        {
+          "numero": 1,
+          "pasta": "edicao-01",
+          "data": "30 de outubro de 2026",
+          "mes": "Outubro 2026",
+          "resumo": "Serviços preliminares concluídos, canteiro de obras em implantação e revisão de projetos, orçamento e planejamento.",
+          "destaques": ["Demolições e limpeza concluídas", "Canteiro 60%", "Maquete 3D das etapas"],
+          "pdf": "Boletim_Haus_Petropolis_Ed01.pdf",
+          "video": "Maquete_Haus_Petropolis_Ed01.mp4"
+        }
+      ]
+    }
+  ]
+}
